@@ -40,12 +40,4 @@ scripts for the quizzes.
 Download and extract [Diskret2Script-main.zip](Diskret2Script-main.zip)
 to access the scripts.
 
-## Recommended Study Approach
 
-1. Review the course summaries.
-2. Work through the previous assignments.
-3. Solve previous exams independently.
-4. Use the available scripts as supplementary tools.
-
-
-Good luck with your exam!
